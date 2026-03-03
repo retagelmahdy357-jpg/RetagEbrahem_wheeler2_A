@@ -1,0 +1,26 @@
+﻿<Page x:Class="RetagEbrahem_wheeler2_A.Role"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:RetagEbrahem_wheeler2_A"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Role">
+
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Back ground.jpg"/>
+        </Grid.Background>
+
+
+        <StackPanel>
+            <Label>Role</Label>
+            <RadioButton x:Name="radgues">Guset</RadioButton>
+            <RadioButton x:Name="radcus">New Customer</RadioButton>
+            <Button Panel.ZIndex="5" x:Name="next" Click="next_Click">Next</Button>
+            <Button Panel.ZIndex="5" Background="White" Name="account" Click="account_Click" >if Allready Have account?</Button>
+        </StackPanel>
+
+    </Grid>
+</Page>
