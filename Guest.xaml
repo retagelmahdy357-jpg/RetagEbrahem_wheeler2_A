@@ -22,6 +22,7 @@
             <Button x:Name="guesacc" Height="30" Width="200" Click="guesacc_Click" >Create An Account</Button>
         <Button x:Name="guescus" Height="30" Width="200" Click="guescus_Click" >Iam a Customer</Button>
             <Button x:Name="btn" Click="btn_Click"> if allready have account</Button>
+<Label>Test2</Label>
         </StackPanel>
       
 
